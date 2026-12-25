@@ -1,5 +1,7 @@
 # Bundesliga Match Intelligence
 
+https://bundesliga-match-intelligence-project-mh5ntt2xgxctxtu34ecqtk.streamlit.app/
+
 Elo ratings, season simulations and the truth about home advantage - built on the free
 [OpenLigaDB](https://api.openligadb.de/) API (1. and 2. Bundesliga, seasons 2010/11 to 2025/26).
 
