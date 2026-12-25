@@ -1,0 +1,12 @@
+.env
+data/demo_raw/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.prefect/
+*.egg-info/
+docs/query_results/
+data/raw/*
+!data/raw/.gitkeep

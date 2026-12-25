@@ -1,0 +1,12 @@
+requests
+pandas>=2.1
+numpy
+SQLAlchemy>=2.0
+psycopg2-binary
+python-dotenv
+pandera
+prefect
+streamlit>=1.35
+plotly
+pytest
+tzdata
